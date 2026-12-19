@@ -1,6 +1,6 @@
 #!/bin/bash
 # Upgrade vim to a version with +clipboard 
-sudo pacman -S gvim
+sudo pacman -S --noconfirm gvim
 
 # Install tmux
 sudo pacman -S --noconfirm tmux
